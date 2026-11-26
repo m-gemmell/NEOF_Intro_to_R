@@ -12,12 +12,12 @@ It is very useful to remember that R always wants rows first then columns second
 ## Read in Parks biodiversity data frame
 ![](/images/biodiversity.png){style="width:150px; background:white; border-radius:5px" fig-align="center"}
 
-To practice subsetting <u id='data_frame_tooltip'>__data frames__</u> with square brackets we will __read__ in a new file called [parks_biodiveristy.csv](https://neof-workshops.github.io/R_j4c0xh/downloads/parks_biodiveristy.csv). 
+To practice subsetting <u id='data_frame_tooltip'>__data frames__</u> with square brackets we will __read__ in a new file called [parks_biodiversity.csv](https://neof-workshops.github.io/R_j4c0xh/downloads/parks_biodiversity.csv). 
 This contains the number of different species of various groups (Bird, Mammal, etc.) in US national parks.
 
 ```{r eval=FALSE}
 #Read in the file
-parks_df <- read.csv("parks_biodiveristy.csv", check.names = FALSE,
+parks_df <- read.csv("parks_biodiversity.csv", check.names = FALSE,
                              row.names = 1)
 #View the resulting object
 parks_df
@@ -25,7 +25,7 @@ parks_df
 colnames(parks_df)
 ```
 
-::: {.callout-note collapse="true" title="parks_biodiveristy.csv source"}
+::: {.callout-note collapse="true" title="parks_biodiversity.csv source"}
 Original data can be found:
 
 <https://www.kaggle.com/datasets/nationalparkservice/park-biodiversity>

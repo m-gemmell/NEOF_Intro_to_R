@@ -4,7 +4,7 @@
 
 - [Liverpool_beaches.csv](https://neof-workshops.github.io/R_j4c0xh/downloads/Liverpool_beaches.csv)
 - [Global_eco_footprint.tsv](https://neof-workshops.github.io/R_j4c0xh/downloads/Global_eco_footprint.tsv)
-- [parks_biodiveristy.csv](https://neof-workshops.github.io/R_j4c0xh/downloads/parks_biodiveristy.csv)
+- [parks_biodiversity.csv](https://neof-workshops.github.io/R_j4c0xh/downloads/parks_biodiversity.csv)
 
 ## Chapter 7-9 files
 
